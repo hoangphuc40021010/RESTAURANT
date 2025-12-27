@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8D42D2C6-5F76-4154-B814-63AE916BB399}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Nhom8_QL_NhaHang</RootNamespace>
+    <AssemblyName>Nhom8_QL_NhaHang</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BanControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BanControl.Designer.cs">
+      <DependentUpon>BanControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheBienMonAn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CheBienMonAn.Designer.cs">
+      <DependentUpon>CheBienMonAn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheBienMonAnControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CheBienMonAnControl.Designer.cs">
+      <DependentUpon>CheBienMonAnControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CungUngControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CungUngControl.Designer.cs">
+      <DependentUpon>CungUngControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DangNhap.Designer.cs">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DanhMucControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DanhMucControl.Designer.cs">
+      <DependentUpon>DanhMucControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataConnect.cs" />
+    <Compile Include="DatBanControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DatBanControl.Designer.cs">
+      <DependentUpon>DatBanControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoanhThuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DoanhThuControl.Designer.cs">
+      <DependentUpon>DoanhThuControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoiMKControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DoiMKControl.Designer.cs">
+      <DependentUpon>DoiMKControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DS_HoaDonControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DS_HoaDonControl.Designer.cs">
+      <DependentUpon>DS_HoaDonControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HienThiTreeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="HienThiTreeView.Designer.cs">
+      <DependentUpon>HienThiTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KhachHangControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="KhachHangControl.Designer.cs">
+      <DependentUpon>KhachHangControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MonAnControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MonAnControl.Designer.cs">
+      <DependentUpon>MonAnControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NguyenLieuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NguyenLieuControl.Designer.cs">
+      <DependentUpon>NguyenLieuControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NhaCungCapControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NhaCungCapControl.Designer.cs">
+      <DependentUpon>NhaCungCapControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NhapNguyenLieuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NhapNguyenLieuControl.Designer.cs">
+      <DependentUpon>NhapNguyenLieuControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NhanVienControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NhanVienControl.Designer.cs">
+      <DependentUpon>NhanVienControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PhieuNhapControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PhieuNhapControl.Designer.cs">
+      <DependentUpon>PhieuNhapControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ThanhToanControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ThanhToanControl.Designer.cs">
+      <DependentUpon>ThanhToanControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ThongKeControl.Designer.cs">
+      <DependentUpon>ThongKeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongTinCaNhanControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ThongTinCaNhanControl.Designer.cs">
+      <DependentUpon>ThongTinCaNhanControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TrangChuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TrangChuControl.Designer.cs">
+      <DependentUpon>TrangChuControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VaiTroControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="VaiTroControl.Designer.cs">
+      <DependentUpon>VaiTroControl.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BanControl.resx">
+      <DependentUpon>BanControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheBienMonAn.resx">
+      <DependentUpon>CheBienMonAn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheBienMonAnControl.resx">
+      <DependentUpon>CheBienMonAnControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CungUngControl.resx">
+      <DependentUpon>CungUngControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DangNhap.resx">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DanhMucControl.resx">
+      <DependentUpon>DanhMucControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DatBanControl.resx">
+      <DependentUpon>DatBanControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoanhThuControl.resx">
+      <DependentUpon>DoanhThuControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoiMKControl.resx">
+      <DependentUpon>DoiMKControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DS_HoaDonControl.resx">
+      <DependentUpon>DS_HoaDonControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HienThiTreeView.resx">
+      <DependentUpon>HienThiTreeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KhachHangControl.resx">
+      <DependentUpon>KhachHangControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MonAnControl.resx">
+      <DependentUpon>MonAnControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NguyenLieuControl.resx">
+      <DependentUpon>NguyenLieuControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NhaCungCapControl.resx">
+      <DependentUpon>NhaCungCapControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NhapNguyenLieuControl.resx">
+      <DependentUpon>NhapNguyenLieuControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NhanVienControl.resx">
+      <DependentUpon>NhanVienControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhieuNhapControl.resx">
+      <DependentUpon>PhieuNhapControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ThanhToanControl.resx">
+      <DependentUpon>ThanhToanControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongKeControl.resx">
+      <DependentUpon>ThongKeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongTinCaNhanControl.resx">
+      <DependentUpon>ThongTinCaNhanControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TrangChuControl.resx">
+      <DependentUpon>TrangChuControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VaiTroControl.resx">
+      <DependentUpon>VaiTroControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
